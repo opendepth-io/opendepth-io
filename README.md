@@ -1,6 +1,6 @@
 # OpenDepth
 
-**5-venue cryptocurrency market microstructure terminal, 1-second time-weighted orderbook depth analytics, whale anomaly radar, cross-venue carry matrix, zero look-ahead aligned backtester, and native MCP server.**
+**Multi-venue CEX & Perp DEX cryptocurrency market microstructure terminal, 1-second time-weighted orderbook depth analytics, whale anomaly radar, cross-venue carry matrix, zero look-ahead aligned backtester, and native MCP server.**
 
 [Website](https://opendepth.io) · [Market Radar & Carry](https://opendepth.io/market) · [BTC Terminal](https://opendepth.io/trade/btc) · [Docs (EN)](https://opendepth.io/docs) · [中文文档](https://opendepth.io/zh/docs) · [MCP & API](https://opendepth.io/docs/mcp) · [X @opendepth_io](https://x.com/opendepth_io) · [Telegram](https://t.me/opendepth_io_bot)
 
@@ -10,7 +10,7 @@
 
 | Capability | Specification |
 |---|---|
-| **Venues & Markets** | **Binance, OKX, Bybit, Hyperliquid, and Aster** — 5,000+ live production perpetual and spot markets |
+| **CEX & Perp DEX Coverage** | Continuously expanding multi-venue coverage across major **CEXs & Perp DEXs** (currently live on **Binance, OKX, Bybit, Bitget, Hyperliquid, and Aster** — `6,000+` production perpetual and spot markets, with more venues continuously added into one unified schema) |
 | **Raw-Trade Bars** | Aggregated directly from raw execution fills on strict UTC boundaries across 12 timeframes (`1m`–`1w`), published 6–9s past minute close |
 | **Orderbook Depth** | **1-second time-weighted** bid/ask liquidity at `±20`, `±100`, `±200`, and `±500 bps`, passive wall absorption, refill latency, T1 sweep impact, and `book_complete_bps` completeness gating |
 | **Strategy Schema** | **75 microstructure fields** (54 stored columns + 21 derived ratios) and **33 converged quantitative indicators** |
@@ -22,7 +22,7 @@
 
 ## Featured Open-Source Repository
 
-- **[`opendepth-io/opendepth-mcp`](https://github.com/opendepth-io/opendepth-mcp)** — Official Model Context Protocol (MCP) client configurations (Claude Desktop, Cursor, Windsurf, VS Code, Claude Code), `server.json` registry manifest, and zero-dependency Node.js / Python / curl examples for OpenDepth's free public market-microstructure API and MCP Server.
+- **[`opendepth-io/opendepth-mcp`](https://github.com/opendepth-io/opendepth-mcp)** — Official Model Context Protocol (MCP) client configurations (Claude Desktop, Cursor, Windsurf, VS Code, Claude Code), `server.json` registry manifest, and zero-dependency Node.js / Python / curl examples for OpenDepth's free public CEX & Perp DEX market-microstructure API and MCP Server.
 
 ---
 
